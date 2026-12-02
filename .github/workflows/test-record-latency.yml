@@ -14,21 +14,21 @@ jobs:
 
         steps:
             - name: Cloning repo
-              uses: actions/checkout@v2
+              uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
               with:
                   fetch-depth: 0
 
             - name: Set up Python 3.9
-              uses: actions/setup-python@v2
+              uses: actions/setup-python@e9aba2c848f5ebd159c070c61ea2c4e2b122355e # v2.3.4
               with:
                   python-version: 3.9
 
             - name: Restore VirtualEnv from cache
-              uses: syphar/restore-virtualenv@v1.2
+              uses: syphar/restore-virtualenv@c23446cde59e2779e6bf8f4dc27aa5c0d6b9ec97 # v1.2
               id: cache-latency
 
             - name: Restore Pip from cache
-              uses: syphar/restore-pip-download-cache@v1
+              uses: syphar/restore-pip-download-cache@0b350c2ce930145e820c087e73d5479c2eb44afb # v1.2
               if: steps.cache-latency.outputs.cache-hit != 'true'
 
             - name: Install Dependencies
