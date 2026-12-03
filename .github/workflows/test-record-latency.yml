@@ -6,6 +6,9 @@ on:
     schedule:
         - cron:  '*/5 * * * *' # every 5 minutes
 
+permissions:
+    contents: read
+
 jobs:
     test-record-latency:
         runs-on: ubuntu-latest
